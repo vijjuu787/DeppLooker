@@ -1,4 +1,4 @@
-# Backtesting Engine
+# Funding rate Arbitrage
 
 A modular Python backtesting engine for funding-rate arbitrage across multiple exchanges.
 
